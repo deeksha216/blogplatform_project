@@ -1,0 +1,20 @@
+[
+  {
+    "id": "post_1",
+    "authorId": "u_demo_author",
+    "authorName": "Alex Rivera",
+    "title": "Welcome to the Blog Platform",
+    "content": "This is a sample post to show how the blog works. You can create your own posts, edit them, delete them, and leave comments on any post. Try logging in with the demo account (author@example.com / author123) or create your own account to start writing.",
+    "createdAt": "2026-07-04T05:14:07.807Z",
+    "updatedAt": "2026-07-04T05:14:07.807Z"
+  },
+  {
+    "id": "post_2",
+    "authorId": "u_demo_author",
+    "authorName": "Alex Rivera",
+    "title": "Tips for Writing Your First Post",
+    "content": "Keep it simple, be genuine, and don't worry about making it perfect. The best blog posts often start as a single idea you want to share. Once you publish, feel free to come back and edit it any time — only you (the author) can edit or delete your own posts.",
+    "createdAt": "2026-07-04T05:14:07.807Z",
+    "updatedAt": "2026-07-04T05:14:07.807Z"
+  }
+]
